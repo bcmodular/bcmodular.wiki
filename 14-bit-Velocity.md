@@ -12,9 +12,9 @@ The module features separate outputs for Note On & Note Off velocity control sig
 ## Module Connections
 | Label | Type | Description | Control Range |
 | ------------- | ------------- | ------------- | ------------- |
-| **MIn** | [MIDI](../Connections) | MIDI input connection |   |
-| **On** | [Async](../Connections) | Note On velocity output | Unipolar |
-| **Off** | [Async](../Connections) | Note Off velocity output | Unipolar |
+| **MIn** | [MIDI](Connections) | MIDI input connection |   |
+| **On** | [Async](Connections) | Note On velocity output | Unipolar |
+| **Off** | [Async](Connections) | Note Off velocity output | Unipolar |
 ## Popup Controls
 | Label | Description |
 | ------------- | ------------- |
