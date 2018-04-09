@@ -1,0 +1,1 @@
+The ScopeSync16 module provides 16 controls which can be switched between 8 banks for access to up to 128 controls.

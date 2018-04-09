@@ -1,0 +1,1 @@
+LFO with switchable waveform between sine, triangle, square, saw up, saw down, and random (S&H). The frequency of the LFO is auto switching between internal and external depending on connection state of the frequency socket. The waveform can be retriggered and the LFO output can be controlled by a simple internal envelope generator.

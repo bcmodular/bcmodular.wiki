@@ -1,0 +1,1 @@
+The ScopeSync64 module provides 64 controls which can be switched between 2 banks for access to up to 128 controls.

@@ -1,0 +1,1 @@
+Sync master multimode oscillator with a choice of 5 waveforms and ext audio pass through. A modulation input is provided for pulse width of square waveform.

@@ -1,0 +1,1 @@
+A variety of control modules are provided in BC Modular for the initiation and manipulation of [[Connections|Async]] parameter control signals.

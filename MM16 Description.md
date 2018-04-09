@@ -1,0 +1,1 @@
+Merges sixteen streams of MIDI data.

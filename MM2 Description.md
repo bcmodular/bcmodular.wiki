@@ -1,0 +1,1 @@
+Merges two streams of MIDI data.

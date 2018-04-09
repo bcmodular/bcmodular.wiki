@@ -1,0 +1,1 @@
+Produces a [[@http://en.wikipedia.org/wiki/Pink_noise|pink noise]] signal

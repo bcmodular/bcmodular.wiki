@@ -1,0 +1,1 @@
+Generates a [[Connections|sync]] control signal in response to incoming 14-bit MIDI pitch bend data. Settings for range from zero and [[Ctrl Smooth S|smoothing]] of control ouput.

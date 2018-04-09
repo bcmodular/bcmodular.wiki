@@ -1,0 +1,1 @@
+Input of up to 32x high resolution controls per MIDI channel using <span class="wiki_link_ext">14-bit MSB/LSB CC pairs ([[@http://www.midi.org/techspecs/midimessages.php#3|CC# 0-63]]). All control is distributed via four BC Pipe connections.</span>

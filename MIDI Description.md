@@ -1,0 +1,1 @@
+MIDI-related modules. The [[bcmodular/BCM Modules|BCM Modules]] are documented separately.

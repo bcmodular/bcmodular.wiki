@@ -1,0 +1,1 @@
+An array which is scalable between 2-128 entries. Takes a control signal at input to select an integer array entry which is then fed to the output. A readout on the module surface can be set to either display this integer value or text for each array index. This module Is compatible with [[Control Edit|BCM button presets]]

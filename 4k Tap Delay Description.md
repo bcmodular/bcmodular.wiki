@@ -1,0 +1,1 @@
+Up to eight single load host based delay lines each with a maximum delay of 85.3 milliseconds. 

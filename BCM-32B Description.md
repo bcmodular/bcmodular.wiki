@@ -1,0 +1,1 @@
+[[bcmodular/BCM Modules|BCM Module]] featuring 32 encoders connected via 4 [[bcmodular/Connections|BC Pipes]], mimicking the layout of the 4 rows of endless rotary encoders on the [[@http://www.behringer.com/EN/Products/BCR2000.aspx|Behringer BCR2000]]

@@ -1,0 +1,1 @@
+The Control Ranger 8 has both [[Connections|Async]] and [[Connections|BC-Pipe]] connectivity and can be looked upon as two Pipe modules internally connected via eight Control Rangers.

@@ -1,0 +1,1 @@
+A good CLM to use where MIDI isn't required within the Circuit Level. This CLM uses almost zero resources.

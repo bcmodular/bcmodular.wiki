@@ -1,0 +1,1 @@
+The Control Ranger is used for defining control ranges to suit different parameter types. It has the same [[Control Edit|control editing]] functionality as [[BCM Modules|BCM modules]] and is compatible with [[BCM Presets|BCM encoder presets]].

@@ -1,0 +1,1 @@
+A DSP based delay which can have it's delay time modulated smoothly across a range between 0-200 samples by a [[bcmodular/Connections|Sync]] source.

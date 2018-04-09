@@ -1,0 +1,1 @@
+This CLM features eight fully editable rotary controls on it's surface which have the same [[Control Edit|control editing]] functionality as [[BCM Modules|BCM modules]] and are compatible with [[BCM Presets|BCM encoder presets]].

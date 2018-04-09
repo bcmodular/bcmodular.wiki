@@ -1,0 +1,1 @@
+Produces white noise that has been filtered through a band-pass filter with adjustable cutoff. The filtered and unfiltered signal is available at separate outputs.

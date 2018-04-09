@@ -1,0 +1,1 @@
+This module converts from an [[Connections|Async]] control range (A) to a [[Connections|Sync]] control range (B). Both pairs of Min & Max values which define the two ranges have parameter control connections for real time adjustment. 

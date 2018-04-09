@@ -1,0 +1,1 @@
+The ScopeSync32 module provides 32 controls which can be switched between 4 banks for access to up to 128 controls.

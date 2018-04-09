@@ -1,0 +1,1 @@
+Up to two single load DSP based delay lines each with a maximum delay of 2000 samples.

@@ -1,0 +1,1 @@
+Combines two Drum Mute signals into a single output. Used in creating Mute Groups, e.g. for open/closed hi-hats.

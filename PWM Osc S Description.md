@@ -1,0 +1,1 @@
+Sync slave pulse oscillator. A modulation input is provided for pulse width of waveform

@@ -1,0 +1,8 @@
+* 8x [[Connections|Audio Input]]
+* 8x [[Connections|Audio Output]]
+* 2x [[Connections|BC Pipe]]
+* 8x [[Connections|Async]]
+* 16x [[Connections|Sync]]
+* 1x [[Connections|MIDI Input]]
+* 1x [[Connections|MIDI Output]]
+* 1x [[Connections|Data]]

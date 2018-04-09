@@ -1,0 +1,1 @@
+Provides support for [[@http://www.midi.org/techspecs/ca31.pdf|CC #88 High Resolution Velocity Prefix]] which achieves 14-bit resolution in velocity events by utilising CC#88 as an LSB (fine) control for subsequent note on/off messages.

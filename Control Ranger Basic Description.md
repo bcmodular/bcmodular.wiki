@@ -1,0 +1,1 @@
+This module converts from one control range (A) to another (B). Both pairs of Min & Max values which define the two ranges have parameter control connections for realtime adjustment.

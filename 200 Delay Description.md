@@ -1,0 +1,1 @@
+A single load DSP based delay line with a maximum delay of 200 samples.

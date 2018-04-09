@@ -1,0 +1,1 @@
+Where other Circuit Level Modules have a fixed modular shell inside, the Patch Loader module instead loads complete pre-saved modular patches (.dev) as a circuit level. Loaded patches can also be switched out in response to preset changes.

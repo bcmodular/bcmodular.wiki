@@ -1,0 +1,1 @@
+[[BCM Modules|BCM Module]] featuring 32 encoders (over 4 groups) and 16 buttons, connected via individual [[Connections|Async Connectors]], mimicking the top section of the [[@http://www.behringer.com/EN/Products/BCF2000.aspx|Behringer BCF2000]] and [[@http://www.behringer.com/EN/Products/BCR2000.aspx|Behringer BCR2000]]

@@ -1,0 +1,1 @@
+This oscillator produces a continuous waveform that changes (morph) from sine to saw. The morph factor and the pulse width can each be controlled.

@@ -1,0 +1,1 @@
+Simple sawtooth polysynth. It's a 2 osc subtractive monosynth which can be used polyphonically with as many voices as you like. By default I've set it to 5 voice, but you can raise the voice count without eating up too much dsp power.

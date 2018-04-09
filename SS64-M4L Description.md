@@ -1,0 +1,1 @@
+A Max For Live patch that handles 64 ScopeSync controls (A1 to H8) across 4 pages.

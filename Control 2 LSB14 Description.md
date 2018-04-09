@@ -1,0 +1,1 @@
+Truncates a unipolar control signal to repeat 128 times across it's range producing a control output suitable for least significant byte in 14-bit data from MIDI output modules

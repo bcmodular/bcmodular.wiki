@@ -1,0 +1,1 @@
+A 4-axis joystick which can either be controlled with the mouse or via windows compatible game controllers. Selection from up to eight connected game controllers per instance while internal control resolution of the module auto-updates to match the chosen controller.

@@ -1,0 +1,25 @@
+={$Page}=
+----
+==Description==
+[[include component="page" wikiName="bcmodular" page="1k Mod Delay Description"]]
+==Usage==
+With up to 1024 samples delay, this module is useful for building chorus-like effects. The delay time on the popup panel is shown in milliseconds (0 - 21.3ms) based on a 48kHz sample rate.
+==Type==
+[[DELAY]]
+==Module==
+[[image:1k-Mod-Delay.png]]
+==Popup==
+[[image:1k-Mod-Delay-Popup.png]]
+==Module Connections==
+||~ Label ||~ Type ||~ Description ||~ Control Range ||
+|| **in** || [[bcmodular/Connections|Audio]] || Audio Input || ||
+|| **m** || [[Connections|Sync]] || Modulation input for delay time || ||
+|| **MR** || [[Connections|Async]] || Control input for modulation range || Unipolar ||
+|| **MO** || [[Connections|Async]] || Control input for modulation offset || Unipolar ||
+|| **dly** || [[Connections|Async]] || Control input for delay time || 0 - 1024 ||
+|| **Out** || [[bcmodular/Connections|Audio]] || Audio Output || ||
+==Popup Controls==
+||~ Label ||~ Description ||
+|| **DELAY** || Adjusts the delay time in milliseconds ||
+|| **RANGE** || Adjusts the modulation range ||
+|| **OFFSET** || Adjusts the modulation offset ||

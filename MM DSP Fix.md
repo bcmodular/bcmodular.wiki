@@ -1,0 +1,2 @@
+Additional dsp files are required to load various of the MIDI Merger modules ([[MM2]], [[MM3]], [[MM5]], [[MM6]], [[MM7]]). Unzip the following file into your Scope\App\Dsp directory and then restart Scope:
+[[file:MMdsp.zip]]

@@ -1,0 +1,1 @@
+With MIDI connectivity and 8 sync IO's, this CLM is a versatile option for Circuit Level patches which require multiple audio rate connections to the host patch.

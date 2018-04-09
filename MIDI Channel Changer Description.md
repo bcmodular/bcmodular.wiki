@@ -1,0 +1,1 @@
+Changes the MIDI Channel of the messages in an incoming MIDI signal to a different MIDI Channel and passes on the messages.

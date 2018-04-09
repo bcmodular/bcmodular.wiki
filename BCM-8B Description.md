@@ -1,0 +1,1 @@
+[[BCM Modules|BCM Module]] featuring 8 faders connected via a single [[Connections|BC Pipe]], mimicking the layout of the 100mm motorised faders of the [[@http://www.behringer.com/EN/Products/BCF2000.aspx|Behringer BCF2000]]

@@ -1,0 +1,1 @@
+14-bit MIDI pitch bend data output in response to an [[Connections|async]] control signal

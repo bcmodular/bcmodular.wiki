@@ -1,0 +1,1 @@
+MIDI module designed to be used in the creation of drum synths. It listens for MIDI note messages with a specific [[MIDI Note Numbers|MIDI note]] or gate inputs and sends on gate signals in response, as well as MIDI velocity data. Also features Mute Inputs and Outputs to allow the creation of Mute Groups, as for open and closed hi-hats.

@@ -1,0 +1,1 @@
+This oscillator produces a continuous waveform that changes (morph) from sine to pulse. The morph factor and the pulse width can each be controlled.

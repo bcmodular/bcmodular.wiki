@@ -1,0 +1,1 @@
+This module outputs various MIDI m<span class="mainbold">essages in response to [[Connections|async]] input. Four <span class="mainbold">control </span>inputs are provided to define status and data bytes. A</span>ll [[@http://www.midi.org/techspecs/midimessages.php|MIDI Channel Voice & System message]]<span class="mainbold"> types can </span>be generated.

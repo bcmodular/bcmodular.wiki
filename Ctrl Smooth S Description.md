@@ -1,0 +1,1 @@
+Applies a variable amount of smoothing to [[Connections|Sync]] signals. Especially useful on frequency parameter controls to reduce audible stepping which can occur when the control source is low resolution

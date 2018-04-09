@@ -1,0 +1,1 @@
+Splits a single incoming MIDI stream into an individual stream per MIDI channel containing the messages relating to their respective channel.

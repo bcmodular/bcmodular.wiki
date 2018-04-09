@@ -1,0 +1,1 @@
+Converts between [[Connections|BC-Pipe]] and eight individual [[Connections|Async]] connections

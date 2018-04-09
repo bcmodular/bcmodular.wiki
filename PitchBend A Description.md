@@ -1,0 +1,1 @@
+Generates three async control signals (2x unipolar + 1x bipolar) in response to incoming 14-bit MIDI pitch bend data. Setting for range from zero of each control ouput.

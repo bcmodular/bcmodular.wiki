@@ -1,0 +1,1 @@
+A single load host based delay line with a maximum delay of 5.461 seconds.

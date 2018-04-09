@@ -1,0 +1,1 @@
+[[BCM Modules|BCM Module]] featuring 24 encoders connected via individual [[Connections|Async Connectors]], mimicking the layout of the 3 rows of endless rotary encoders on the [[@http://www.behringer.com/EN/Products/BCR2000.aspx|Behringer BCR2000]]

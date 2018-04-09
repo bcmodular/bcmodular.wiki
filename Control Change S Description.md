@@ -1,0 +1,1 @@
+Generates a [[bcmodular/Connections|sync]] control signal in response to incoming MIDI CC data. Settings for CC#, MIDI channel, control range from zero and [[Ctrl Smooth S|smoothing]].

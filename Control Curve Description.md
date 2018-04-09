@@ -1,0 +1,1 @@
+Applies a curve as defined by realtime controls for type, amount and offset to a control signal. Has reduced resolution compared to regular control signals with only 128 steps in the curve so is best suited to control signals derived from MIDI like velocity and aftertouch

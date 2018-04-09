@@ -1,0 +1,1 @@
+Allows MIDI events selected from the popup panel to be filtered from the data stream. Outputs and activity LEDs are provided for both filtered and unfiltered MIDI data.
